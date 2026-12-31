@@ -1,0 +1,25 @@
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Private documents
+app/data/
+
+# Qdrant storage
+qdrant_storage/
+
+
